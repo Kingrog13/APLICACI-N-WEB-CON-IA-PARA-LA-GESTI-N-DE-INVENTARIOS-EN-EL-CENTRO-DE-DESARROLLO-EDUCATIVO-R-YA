@@ -7,23 +7,17 @@ PHP 8.1+ (sin frameworks) · MariaDB/MySQL · HTML + CSS + un poco de JS. Funcio
 
 1. Instale XAMPP e inicie **Apache** y **MySQL**.
 2. Copie esta carpeta a `C:\xampp\htdocs\ruya` (debe quedar `C:\xampp\htdocs\ruya\index.php`).
-3. En `http://localhost/phpmyadmin` → **Importar**, en este orden: `db/schema.sql` → `db/seed.sql` → `db/demo.sql` *(demo es opcional)*.
+3. En `http://localhost/phpmyadmin` → **Importar**, en este orden: `db/ruyadb.sql`.
 4. Abra `http://localhost/ruya` e inicie sesión.
 5. Si su MySQL tiene clave de root, ajústela en `app/config.php`.
-
-## Si ya tenía la versión 1 instalada
-
-No borre nada: copie los archivos nuevos encima y en phpMyAdmin importe **solo** `db/actualizacion_v2.sql`
-(agrega correo y registro con aprobación a los usuarios y la tabla de recuperación; conserva todos sus datos y se puede ejecutar más de una vez).
-Los usuarios que ya existen no tienen correo: pídales que lo agreguen en **Mi cuenta**, o hágalo usted en **Usuarios → Editar**.
 
 ## Usuarios iniciales
 
 | Usuario | Clave | Rol |
 |---|---|---|
 | `admin` | `Ruya2026*` | Directivo |
-| `administrativo` | `Demo2026*` | Administrativo (solo con `demo.sql`) |
-| `supervisor` | `Demo2026*` | Supervisor (solo con `demo.sql`) |
+| `administrativo` | `Demo2026*` | Administrativo |
+| `supervisor` | `Demo2026*` | Supervisor |
 
 Cambie la clave de `admin` al entrar (**Mi cuenta**) y agréguele un correo.
 
